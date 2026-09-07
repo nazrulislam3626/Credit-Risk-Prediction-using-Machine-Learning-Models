@@ -1,3 +1,10 @@
+<img width="4150" height="2400" alt="6c82721d-2c0a-4129-a056-4496f95f7ca3-0002" src="https://github.com/user-attachments/assets/947050b4-18ea-428e-b160-4eff9b428443" />
+<img width="4150" height="2400" alt="6c82721d-2c0a-4129-a056-4496f95f7ca3-0001" src="https://github.com/user-attachments/assets/cdbf7d3c-fa17-49e1-a718-b0c4cdc69340" />
+<img width="4150" height="2400" alt="6c82721d-2c0a-4129-a056-4496f95f7ca3-0000" src="https://github.com/user-attachments/assets/977d14a2-939b-4d3a-9187-efd8c7b814e4" />
+<img width="4150" height="2400" alt="6c82721d-2c0a-4129-a056-4496f95f7ca3-0006" src="https://github.com/user-attachments/assets/768b6f6b-15b7-4d3d-8dfb-107c3f2e1a67" />
+<img width="4150" height="2400" alt="6c82721d-2c0a-4129-a056-4496f95f7ca3-0005" src="https://github.com/user-attachments/assets/3d89aa8a-00f7-4368-b38f-fadc027303ed" />
+<img width="4150" height="2400" alt="6c82721d-2c0a-4129-a056-4496f95f7ca3-0004" src="https://github.com/user-attachments/assets/4113deef-b593-403c-b3a8-27d20bfc8f5b" />
+<img width="4150" height="2400" alt="6c82721d-2c0a-4129-a056-4496f95f7ca3-0003" src="https://github.com/user-attachments/assets/b482bd46-18b1-4794-95de-515c77d8870a" />
 # Credit-Risk-Prediction-using-Machine-Learning-Models
 # Credit Risk Prediction using Machine Learning Models
 
